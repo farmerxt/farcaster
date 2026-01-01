@@ -1,0 +1,7 @@
+{
+  "accountAssociation": {
+    "header": "eyJmaWQiOjIzOTQzNiwidHlwZSI6ImN1c3RvZHkiLCJrZXkiOiIweDQ2MDgzNjRiMTZDMWE1OTdFMzUyNzUzZEE4NTc4YmMxM2I1RjBhYjYifQ",
+    "payload": "eyJkb21haW4iOiJnbS1iYXNlLW5pbmUudmVyY2VsLmFwcCJ9",
+    "signature": "b8jBPx00IetmSJF22YcHts5hv7c+XtL2nnSw6PreFx0xOKJpYSNIlAB9iiTmwBJ6kBn8pKwmWp/emMeu4Mwrnhs="
+  }
+}
